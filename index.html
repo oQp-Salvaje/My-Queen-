@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#160e1b">
+  <title>My Queen | Una carta para ti</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="sky" aria-hidden="true">
+    <div class="stars" id="stars"></div>
+    <div class="moon"></div>
+    <div class="shooting-star"></div>
+  </div>
+  <div class="petals" id="petals" aria-hidden="true"></div>
+
+  <main>
+    <section class="intro screen" id="intro">
+      <p class="eyebrow">UN DETALLE HECHO CON CARIÑO</p>
+      <div class="intro-heart" aria-hidden="true">♡</div>
+      <h1>Para alguien<br><em>muy especial</em></h1>
+      <p class="intro-sub">Hay cosas bonitas que merecen un lugar especial.</p>
+      <button class="primary-btn" id="openLetter">Abrir mi pequeño universo <span>✦</span></button>
+      <p class="tiny-note">Con cariño, para My Queen</p>
+    </section>
+
+    <section class="experience hidden" id="experience">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="My Queen">♡ <span>My Queen</span></a>
+        <button class="sound-btn" id="soundToggle" aria-label="Activar sonido" title="Sonido ambiental">♫ <span id="soundLabel">Sonido apagado</span></button>
+      </header>
+
+      <section class="hero">
+        <p class="eyebrow">UN JARDÍN PARA TI</p>
+        <h2>Si pudiera regalarte<br><em>un lugar...</em></h2>
+        <p>Sería uno donde cada flor guardara un pensamiento bonito<br class="desktop"> y cada estrella recordara lo especial que eres.</p>
+      </section>
+
+      <section class="garden-section">
+        <div class="garden" id="garden">
+          <div class="glow glow-one"></div><div class="glow glow-two"></div>
+          <div class="hill hill-back"></div><div class="hill hill-front"></div>
+          <div class="flower flower-a" data-message="Tu presencia tiene esa manera tan bonita de hacer que un día normal se sienta diferente." aria-label="Flor: un mensaje para ti"><span>✿</span></div>
+          <div class="flower flower-b" data-message="A veces, una conversación sencilla puede convertirse en el momento favorito del día." aria-label="Flor: un mensaje para ti"><span>❀</span></div>
+          <div class="flower flower-c" data-message="Me gusta la tranquilidad que transmites y lo bonito que puede sentirse coincidir contigo." aria-label="Flor: un mensaje para ti"><span>✿</span></div>
+          <div class="flower flower-d" data-message="Ojalá nunca te falten motivos para sonreír, sueños por cumplir y personas que te cuiden bonito." aria-label="Flor: un mensaje para ti"><span>❀</span></div>
+          <div class="flower flower-e" data-message="La distancia puede separar lugares, pero no impide que alguien tenga un pensamiento bonito para ti." aria-label="Flor: un mensaje para ti"><span>✿</span></div>
+          <div class="firefly f1"></div><div class="firefly f2"></div><div class="firefly f3"></div>
+          <div class="garden-hint">Toca las flores para descubrir sus mensajes</div>
+        </div>
+        <div class="message-pop" id="messagePop" role="status" aria-live="polite">
+          <button class="close-pop" id="closePop" aria-label="Cerrar">×</button>
+          <span class="pop-flower">✿</span>
+          <p id="flowerMessage"></p>
+        </div>
+      </section>
+
+      <section class="letter-wrap" id="letter">
+        <div class="letter-card">
+          <div class="letter-decoration">❦</div>
+          <p class="letter-kicker">UNAS PALABRAS PARA TI</p>
+          <h2>My <em>Queen</em></h2>
+          <div class="letter-rule"><span>♡</span></div>
+          <div class="letter-copy">
+            <p>Hay algo que he querido expresar de una manera especial. A veces veo a personas que se quieren bonito y me pregunto qué tan afortunado debe sentirse alguien al encontrar una compañía con la que pueda ser él mismo, hablar con tranquilidad y sentirse comprendido.</p>
+            <p>Antes de conocerte, no imaginaba que una conversación pudiera cambiar tanto el ánimo de un día. Incluso cuando hay distancia, hablar contigo puede hacer que todo se sienta un poquito más ligero. Hay personas que llegan sin hacer ruido y, aun así, consiguen convertirse en una parte bonita de nuestros días.</p>
+            <p>Me gusta esa felicidad que aparece con un mensaje tuyo, la calma que puede dejar una charla y la ilusión de seguir descubriendo quién eres. No se trata de que todo sea perfecto; se trata de valorar los pequeños momentos, escucharnos, comprendernos y tratarnos con cariño.</p>
+            <p>Quiero que sepas que admiro mucho lo que eres. Deseo que la vida te regale razones para sonreír, que tus sueños encuentren su camino y que nunca dudes de lo valiosa que eres. Ojalá yo también pueda aportar un poquito de alegría a tus días, así como tú has logrado hacerlo con los míos.</p>
+            <p>Si algún día la distancia deja de ser un obstáculo, me gustaría poder mirarte a los ojos, compartir un momento contigo y agradecerte en persona por cada conversación y cada sonrisa que, incluso desde lejos, has conseguido regalarme.</p>
+            <p>No escribo esto para pedirte nada ni para apresurar sentimientos. Solo quería regalarte estas palabras y recordarte que significas algo bonito para mí. Me gustaría seguir conociéndote, con paciencia, sinceridad y dejando que las cosas encuentren su propio ritmo.</p>
+          </div>
+          <div class="letter-sign">
+            <span>Con mucho cariño,</span>
+            <strong>Alguien que te desea cosas bonitas <b>♡</b></strong>
+          </div>
+          <div class="letter-bottom">HECHO ESPECIALMENTE PARA TI · MY QUEEN</div>
+        </div>
+      </section>
+
+      <section class="ending">
+        <div class="ending-orbit">♡</div>
+        <p class="eyebrow">Y UNA ÚLTIMA COSITA...</p>
+        <h2>Gracias por ser<br><em>una coincidencia tan bonita.</em></h2>
+        <p>Que nunca te falten estrellas para soñar<br>ni motivos para sonreír.</p>
+        <button class="outline-btn" id="surpriseBtn">Un último detalle ✨</button>
+        <p class="surprise hidden" id="surprise">Si pudiera ponerle un nombre a este pequeño universo, llevaría el tuyo. ♡</p>
+        <div class="end-sign">My Queen <span>♡</span></div>
+      </section>
+      <footer>Un pequeño universo creado con cariño.</footer>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
